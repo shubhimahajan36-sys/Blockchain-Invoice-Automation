@@ -1,3 +1,4 @@
+
 # Blockchain Invoice Automation
 
 ## 📌 Project Description
@@ -26,3 +27,5 @@ To transform traditional invoicing systems by providing a secure, automated, and
 
 This project serves as a foundational backbone for any blockchain-powered invoicing or financial automation platform. Let me know if you want a **Hardhat/Truffle version**, **deployment scripts**, or a **frontend UI**!
 0x9dd2a54cf35E14571b1e3802148A04398e396081
+<img width="1424" height="692" alt="image" src="https://github.com/user-attachments/assets/474b3f1c-4876-43d1-a889-e5c620854e25" />
+
